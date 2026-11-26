@@ -3,6 +3,12 @@
 Mọi thay đổi đáng chú ý của skill này được ghi ở đây.
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/); phiên bản theo [SemVer](https://semver.org/lang/vi/).
 
+## [Unreleased]
+
+### Sửa
+
+- **Playbook (Phase 8)**: thêm dòng cho file mà công cụ ghi lại mỗi lần chạy (`*.tfstate`): chặn principal khác bằng cách tắt kế thừa, giữ `(M)` cho chủ sở hữu. Hạ xuống chỉ-đọc làm Terraform không ghi được state (đo trên Terraform 1.17.2).
+
 ## [1.7.0] — 2026-11-16
 
 Rút từ một phiên full audit thực tế trên Windows 11 (chạy đủ Phase 0–18, một lượt elevated, triage từng finding). Chỉ đưa vào các điều đã đo trong phiên đó.
