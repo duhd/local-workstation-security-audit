@@ -3,7 +3,7 @@
 Mọi thay đổi đáng chú ý của skill này được ghi ở đây.
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/); phiên bản theo [SemVer](https://semver.org/lang/vi/).
 
-## [Unreleased]
+## [1.7.1] — 2026-11-26
 
 ### Sửa
 
